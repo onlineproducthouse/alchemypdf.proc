@@ -4,7 +4,7 @@
   "description": "AlcheMyPDF API Integration Tests",
   "main": "lib/index.js",
   "types": "types/index.d.ts",
-  "author": "Bongani Masuku <bongani@1702tech.com>",
+  "author": "onlineproducthouse <info@onlineproducthouse.com>",
   "license": "ISC",
   "files": [
     "lib"
