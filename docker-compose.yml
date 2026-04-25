@@ -49,4 +49,3 @@ services:
     environment:
       ALCHEMYPDF_DB_HOST: pg
       ALCHEMYPDF_OVERRIDE_CALLBACK: true
-      ALCHEMYPDF_OVERRIDE_CALLBACK_VALUE: api
