@@ -19,7 +19,7 @@
     "type": "git",
     "url": "git"
   },
-  "author": "Bongani Masuku <bongani@1702tech.com>",
+  "author": "onlineproducthouse <info@onlineproducthouse.com>",
   "license": "ISC",
   "workspaces": [
     "packages/config",
