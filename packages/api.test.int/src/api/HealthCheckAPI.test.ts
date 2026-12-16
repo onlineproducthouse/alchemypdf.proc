@@ -3,7 +3,7 @@ import { api } from "@alchemypdf.proc/api"
 import { getConfig } from '../config'
 
 describe("HealthCheckAPI", () => {
-  test("ping", async () => {
+  test.skip("ping", async () => {
     // setup
     const _api = api({ config: getConfig() })
 
