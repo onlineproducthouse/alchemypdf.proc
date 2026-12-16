@@ -9,7 +9,7 @@ const HealthCheckAPI = (payload: IAPIConfig): IHealthCheckAPI => {
     try {
       return await HTTPRequest<undefined, DefaultHTTPResponse>({
         method: 'GET',
-        url: `${payload.config.apiHost()}/api/HealthCheck/Ping`,
+        url: `${payload.config.apiUrl()}/api/HealthCheck/Ping`,
         headers: getHTTPRequestHeaders(payload),
         data: undefined,
       });
