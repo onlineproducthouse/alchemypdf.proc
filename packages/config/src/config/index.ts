@@ -4,6 +4,7 @@ export type Environment = {
   apiProtocol: string
   apiHost: string
   apiPort: string
+  apiUrl: string
   apiBasePath: string
   overrideCallback: boolean
 }
@@ -19,7 +20,7 @@ export interface IConfig {
 export function config(env: Environment): IConfig {
   const apiKey = (): string => env.apiKey;
   const apiHost = (): string => `${env.apiProtocol}://${env.apiHost}:${env.apiPort}`;
-  const apiUrl = (): string => `${apiHost()}${env.apiBasePath}`;
+  const apiUrl = (): string => `${env.apiUrl}${env.apiBasePath}`;
 
   return {
     apiKey,
