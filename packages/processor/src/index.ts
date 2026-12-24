@@ -19,6 +19,8 @@ const runProcessor = async (ioc: IoC): Promise<void> => {
       ? ioc.config.callbackUrl()
       : payload.callbackUrl
 
+    console.log("callbackUrl - ", callbackUrl)
+
     const _callback = await ioc.alcheMyPdfAPI.callback(callbackUrl, {
       pdfString: convertHtml.htmlBase64,
       success: true
