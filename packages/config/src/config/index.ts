@@ -7,6 +7,7 @@ export type Environment = {
 
 export interface IConfig {
   apiKey(): string
+  apiHost(): string
   apiUrl(): string
   overrideCallback(): boolean
   callbackUrl(): string
@@ -14,10 +15,12 @@ export interface IConfig {
 
 export function config(env: Environment): IConfig {
   const apiKey = (): string => env.apiKey;
-  const apiUrl = (): string => `${env.apiUrl}${env.apiBasePath}`;
+  const apiHost = (): string => env.apiUrl;
+  const apiUrl = (): string => `${apiHost()}${env.apiBasePath}`;
 
   return {
     apiKey,
+    apiHost,
     apiUrl,
     overrideCallback: () => env.overrideCallback,
     callbackUrl: () => apiUrl() + '/Request/Callback',
